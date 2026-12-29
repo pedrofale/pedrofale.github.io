@@ -19,6 +19,7 @@ I do my best to provide constructive criticism to authors of papers submitted to
 ### Selected papers
 Please see my [Google Scholar page](https://scholar.google.com/citations?hl=en&user=wBVuepgAAAAJ&view_op=list_works&sortby=pubdate) for a complete list.
 * Pedro F. Ferreira, Oskar Kviman, Jens Lagergren. Phylospatial optimal transport for single-cell and spatial transcriptomics data integration. 2026.
+* Oskar Kviman * , Pedro F. Ferreira * , Seong-Hwan Jun, Hosein Toosi, Jens Lagergren. A reformulation of the t-test in single-cell transcriptomics dramatically reduces false positives. 2026.
 * Jack Kuipers * , Mustafa A. Tuncel * , Pedro F. Ferreira * , Katharina Jahn, Niko Beerenwinkel. Single-cell copy number calling and event history reconstruction. 2025.
 * Pedro F. Ferreira, Jack Kuipers, Niko Beerenwinkel. Identifying hierarchical cell states and gene signatures with deep exponential families for single-cell transcriptomics. 2024.
 * Pedro F. Ferreira, Jack Kuipers, Niko Beerenwinkel. Mapping single-cell transcriptomes to copy number evolutionary trees. 2021.
